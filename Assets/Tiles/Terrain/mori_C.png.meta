@@ -1,0 +1,1081 @@
+fileFormatVersion: 2
+guid: 173cc1c8e8616e64689abd4cadbcd418
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4970556538238232375
+    second: mori_C_0
+  - first:
+      213: -5470915329213094151
+    second: mori_C_1
+  - first:
+      213: 2418191029844980124
+    second: mori_C_2
+  - first:
+      213: -6057791592049445540
+    second: mori_C_3
+  - first:
+      213: 7167687143287631157
+    second: mori_C_4
+  - first:
+      213: 3542589474707910141
+    second: mori_C_5
+  - first:
+      213: -8474604566559463782
+    second: mori_C_6
+  - first:
+      213: -6485387685988404993
+    second: mori_C_7
+  - first:
+      213: 7846526630554735518
+    second: mori_C_8
+  - first:
+      213: 4007428427190888654
+    second: mori_C_9
+  - first:
+      213: 8182362900528495836
+    second: mori_C_10
+  - first:
+      213: -4479059787677080958
+    second: mori_C_11
+  - first:
+      213: 75640292873528531
+    second: mori_C_12
+  - first:
+      213: -284926567390512331
+    second: mori_C_13
+  - first:
+      213: -8885015569726854102
+    second: mori_C_14
+  - first:
+      213: 8013098547834683166
+    second: mori_C_15
+  - first:
+      213: 1734090874809446213
+    second: mori_C_16
+  - first:
+      213: -2457637596345198348
+    second: mori_C_17
+  - first:
+      213: -6343941266480677000
+    second: mori_C_18
+  - first:
+      213: -1843313552007793591
+    second: mori_C_19
+  - first:
+      213: -1237811706713034987
+    second: mori_C_20
+  - first:
+      213: -8969485781627958803
+    second: mori_C_21
+  - first:
+      213: 7639151888099896942
+    second: mori_C_22
+  - first:
+      213: 7438109031072147532
+    second: mori_C_23
+  - first:
+      213: 693442659477065343
+    second: mori_C_24
+  - first:
+      213: 4151138538926590277
+    second: mori_C_25
+  - first:
+      213: -7673167338626375234
+    second: mori_C_26
+  - first:
+      213: 8380852911776053553
+    second: mori_C_27
+  - first:
+      213: -3258870079119330637
+    second: mori_C_28
+  - first:
+      213: 7122935634034430831
+    second: mori_C_29
+  - first:
+      213: -3691050254108695107
+    second: mori_C_30
+  - first:
+      213: 4315162366602694753
+    second: mori_C_31
+  - first:
+      213: 7462564005338630265
+    second: mori_C_32
+  - first:
+      213: -3990859317979572063
+    second: mori_C_33
+  - first:
+      213: -6073129797573692557
+    second: mori_C_34
+  - first:
+      213: 3229764411973007434
+    second: mori_C_35
+  - first:
+      213: -4908082859802636511
+    second: mori_C_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mori_C_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 429
+        width: 384
+        height: 336
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c89052e929050bb0800000000000000
+      internalID: -4970556538238232375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_1
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 525
+        width: 145
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6a3068e776314b0800000000000000
+      internalID: -5470915329213094151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_2
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 672
+        width: 94
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9132f4fde32f8120800000000000000
+      internalID: 2418191029844980124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_3
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 621
+        width: 142
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c557b8084a66eeba0800000000000000
+      internalID: -6057791592049445540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_4
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 525
+        width: 47
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d2bc41b7db87360800000000000000
+      internalID: 7167687143287631157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_5
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 334
+        width: 97
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfda0099b5ec92130800000000000000
+      internalID: 3542589474707910141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_6
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 574
+        width: 140
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96e15e0c08246a80800000000000000
+      internalID: -8474604566559463782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_7
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 526
+        width: 140
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0f7f9b2464ff5a0800000000000000
+      internalID: -6485387685988404993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_8
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 334
+        width: 95
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e939bd6d56674ec60800000000000000
+      internalID: 7846526630554735518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_9
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 428
+        width: 95
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8e3891cee3d9730800000000000000
+      internalID: 4007428427190888654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_10
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 430
+        width: 193
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcf55db4b79d8170800000000000000
+      internalID: 8182362900528495836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_11
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 334
+        width: 94
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28265cbaade27d1c0800000000000000
+      internalID: -4479059787677080958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_12
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 237
+        width: 141
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4ee63127abc0100800000000000000
+      internalID: 75640292873528531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_13
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 285
+        width: 133
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bfd9bebccbb0cf0800000000000000
+      internalID: -284926567390512331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_14
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 331
+        width: 82
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cad960a6512b480800000000000000
+      internalID: -8885015569726854102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_15
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 334
+        width: 89
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f72ed8cae343f60800000000000000
+      internalID: 8013098547834683166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_16
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 94
+        width: 127
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f6349867ab01810800000000000000
+      internalID: 1734090874809446213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_17
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 93
+        width: 95
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8133390a7b4edd0800000000000000
+      internalID: -2457637596345198348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_18
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 141
+        width: 142
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f3a7f970bc5f7a0800000000000000
+      internalID: -6343941266480677000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_19
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 237
+        width: 94
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94479ea371c3b66e0800000000000000
+      internalID: -1843313552007793591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_20
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 141
+        width: 142
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fac8a9fc862dee0800000000000000
+      internalID: -1237811706713034987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_21
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 93
+        width: 117
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de90628343cf58380800000000000000
+      internalID: -8969485781627958803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_22
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 141
+        width: 36
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ee2731b28b30a60800000000000000
+      internalID: 7639151888099896942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_23
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 144
+        width: 76
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c482ea541c8793760800000000000000
+      internalID: 7438109031072147532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_24
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 93
+        width: 49
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e8b3ebc6a9f9900800000000000000
+      internalID: 693442659477065343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_25
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 0
+        width: 45
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549472ae18ecb9930800000000000000
+      internalID: 4151138538926590277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_26
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 94
+        width: 94
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1ab0fa5fe638590800000000000000
+      internalID: -7673167338626375234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_27
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 94
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139b531d155ce4470800000000000000
+      internalID: 8380852911776053553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_28
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 96
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b271f4edea26c2d0800000000000000
+      internalID: -3258870079119330637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_29
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 0
+        width: 92
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6318906830c9d260800000000000000
+      internalID: 7122935634034430831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_30
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 94
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db56cb39951c6ccc0800000000000000
+      internalID: -3691050254108695107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 288
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160dc794f4982eb30800000000000000
+      internalID: 4315162366602694753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_32
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 0
+        width: 95
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97843dbac6a509760800000000000000
+      internalID: 7462564005338630265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_33
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 46
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a81543489e9d98c0800000000000000
+      internalID: -3990859317979572063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_34
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 0
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373b7cc30a8e7bba0800000000000000
+      internalID: -6073129797573692557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_35
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 0
+        width: 89
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4879d3ee9d62dc20800000000000000
+      internalID: 3229764411973007434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mori_C_36
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 0
+        width: 97
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12fc745a4acf2ebb0800000000000000
+      internalID: -4908082859802636511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 10ba1b10d4e3f114e9808c5480b3ad86
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":48.0,"y":48.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      mori_C_0: -4970556538238232375
+      mori_C_1: -5470915329213094151
+      mori_C_10: 8182362900528495836
+      mori_C_11: -4479059787677080958
+      mori_C_12: 75640292873528531
+      mori_C_13: -284926567390512331
+      mori_C_14: -8885015569726854102
+      mori_C_15: 8013098547834683166
+      mori_C_16: 1734090874809446213
+      mori_C_17: -2457637596345198348
+      mori_C_18: -6343941266480677000
+      mori_C_19: -1843313552007793591
+      mori_C_2: 2418191029844980124
+      mori_C_20: -1237811706713034987
+      mori_C_21: -8969485781627958803
+      mori_C_22: 7639151888099896942
+      mori_C_23: 7438109031072147532
+      mori_C_24: 693442659477065343
+      mori_C_25: 4151138538926590277
+      mori_C_26: -7673167338626375234
+      mori_C_27: 8380852911776053553
+      mori_C_28: -3258870079119330637
+      mori_C_29: 7122935634034430831
+      mori_C_3: -6057791592049445540
+      mori_C_30: -3691050254108695107
+      mori_C_31: 4315162366602694753
+      mori_C_32: 7462564005338630265
+      mori_C_33: -3990859317979572063
+      mori_C_34: -6073129797573692557
+      mori_C_35: 3229764411973007434
+      mori_C_36: -4908082859802636511
+      mori_C_4: 7167687143287631157
+      mori_C_5: 3542589474707910141
+      mori_C_6: -8474604566559463782
+      mori_C_7: -6485387685988404993
+      mori_C_8: 7846526630554735518
+      mori_C_9: 4007428427190888654
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

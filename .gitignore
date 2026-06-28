@@ -1,0 +1,64 @@
+##############################
+# Unity
+##############################
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+MemoryCaptures/
+UserSettings/
+
+##############################
+# Visual Studio
+##############################
+
+.vs/
+.vscode/
+.idea/
+
+##############################
+# Generated files
+##############################
+
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+##############################
+# Unity generated packages
+##############################
+
+*.unitypackage
+
+##############################
+# OS files
+##############################
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+##############################
+# Archives (Optional)
+##############################
+
+*.zip
+*.rar
+*.7z
+
+##############################
+# Crash Dumps
+##############################
+
+sysinfo.txt
